@@ -1,0 +1,6 @@
+target
+.idea
+infra/.terraform
+infra/filemanager-private-key.pem
+.terraform.lock.hcl
+terraform.tfstate*
